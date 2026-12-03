@@ -613,7 +613,7 @@
       <row SECID="RU000A0JRU20" SECNAME="Северо-Зап.концес.комп. сер.03" MARKETPRICE="0.00" ACCRUEDINT="8.5" />
       <row SECID="RU000A0JRU46" SECNAME="Северо-Зап.концес.комп. сер.04" MARKETPRICE="0.00" ACCRUEDINT="8.5" />
       <row SECID="RU000A0JS4J1" SECNAME="Запад.скор.диаметр АО об.03" MARKETPRICE="0.00" ACCRUEDINT="30.19" />
-      <row SECID="RU000A0JS4K9" SECNAME="Запад.скор.диаметр АО об.04" MARKETPRICE="0.00" ACCRUEDINT="30.19" />
+      <row SECID="RU000A0JS4K9" SECNAME="Запад.скор.диаметр АО об.04" MARKETPRICE="980.20" ACCRUEDINT="30.19" />
       <row SECID="RU000A0JS4L7" SECNAME="Запад.скор.диаметр АО об.05" MARKETPRICE="0.00" ACCRUEDINT="30.19" />
       <row SECID="RU000A0JS4Z7" SECNAME="ВЭБ.РФ об. сер. 21" MARKETPRICE="1052.40" ACCRUEDINT="52.99" />
       <row SECID="RU000A0JS9X1" SECNAME="Ситиматик - Нижний Новгород АО" MARKETPRICE="0.00" ACCRUEDINT="0" />
@@ -961,12 +961,12 @@
       <row SECID="RU000A102JB9" SECNAME="ДОМ.РФ Ипотечный агент БО 1P2" MARKETPRICE="205.50" ACCRUEDINT="0.26" />
       <row SECID="RU000A102K13" SECNAME="ДОМ.РФ Ипотечный агент БО 1P4" MARKETPRICE="190.21" ACCRUEDINT="3.38" />
       <row SECID="RU000A102K39" SECNAME="РЕСО-Лизинг ООО БО-П-08" MARKETPRICE="998.00" ACCRUEDINT="65.97" />
-      <row SECID="RU000A102K88" SECNAME="Санкт-Петербург обл. 35004" MARKETPRICE="0.00" ACCRUEDINT="7.24" />
+      <row SECID="RU000A102K88" SECNAME="Санкт-Петербург обл. 35004" MARKETPRICE="735.00" ACCRUEDINT="7.24" />
       <row SECID="RU000A102KN2" SECNAME="Калининградская область 35003" MARKETPRICE="288.30" ACCRUEDINT="3.96" />
       <row SECID="RU000A102L53" SECNAME="ДОМ.РФ Ипотечный агент БО 1P6" MARKETPRICE="0.00" ACCRUEDINT="0" />
       <row SECID="RU000A102L61" SECNAME="Минфин Челябинской обл 35002" MARKETPRICE="0.00" ACCRUEDINT="2.53" />
       <row SECID="RU000A102L79" SECNAME="Минфин Челябинской обл 35003" MARKETPRICE="0.00" ACCRUEDINT="2.53" />
-      <row SECID="RU000A102L87" SECNAME="ДОМ.РФ Ипотечный агент БО 1P5" MARKETPRICE="0.00" ACCRUEDINT="2.97" />
+      <row SECID="RU000A102L87" SECNAME="ДОМ.РФ Ипотечный агент БО 1P5" MARKETPRICE="195.77" ACCRUEDINT="2.97" />
       <row SECID="RU000A102LF6" SECNAME="Пионер-Лизинг БО-П04" MARKETPRICE="986.50" ACCRUEDINT="60.12" />
       <row SECID="RU000A102LU5" SECNAME="ГПБ (АО) БО 001Р-20Р" MARKETPRICE="981.20" ACCRUEDINT="62.08" />
       <row SECID="RU000A102MC1" SECNAME="ИА Титан-3 02" MARKETPRICE="0.00" ACCRUEDINT="0" />
