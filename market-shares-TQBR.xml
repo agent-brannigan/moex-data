@@ -99,7 +99,7 @@
       <row SECID="FESH" SECNAME="ДВ морское пароходство ПАО ао" MARKETPRICE="72.72" ACCRUEDINT="0.0" />
       <row SECID="FINC" SECNAME="ФИНСТАР Денежный рынок +" MARKETPRICE="1467.9" ACCRUEDINT="0.0" />
       <row SECID="FIXR" SECNAME="ПАО Фикс Прайс" MARKETPRICE="0.609" ACCRUEDINT="0.0" />
-      <row SECID="FLEX" SECNAME="БПИФ Озон с переменным купоном" MARKETPRICE="100.21" ACCRUEDINT="0.0" />
+      <row SECID="FLEX" SECNAME="БПИФ Озон с переменным купоном" MARKETPRICE="100.5" ACCRUEDINT="0.0" />
       <row SECID="FLOT" SECNAME="Совкомфлот ао" MARKETPRICE="74.02" ACCRUEDINT="0.0" />
       <row SECID="FLOW" SECNAME="БПИФ Первая Ежемесячный доход" MARKETPRICE="1015.3" ACCRUEDINT="0.0" />
       <row SECID="FMBR" SECNAME="БПИФ Финам Облиг с капитализац" MARKETPRICE="11.536" ACCRUEDINT="0.0" />
@@ -218,7 +218,7 @@
       <row SECID="OBLG" SECNAME="БПИФ ВИМКорпоративныеоблигации" MARKETPRICE="215.56" ACCRUEDINT="0.0" />
       <row SECID="OFZS" SECNAME="БПИФ УК ОЗОН-ОФЗ" MARKETPRICE="103.15" ACCRUEDINT="0.0" />
       <row SECID="OGKB" SECNAME="ОГК-2 ПАО ао" MARKETPRICE="0.2054" ACCRUEDINT="0.0" />
-      <row SECID="OGLD" SECNAME="БПИФ Озон Золото" MARKETPRICE="99.98" ACCRUEDINT="0.0" />
+      <row SECID="OGLD" SECNAME="БПИФ Озон Золото" MARKETPRICE="99.77" ACCRUEDINT="0.0" />
       <row SECID="OKEY" SECNAME="ГДР OKEY Group S.A. ORD SHS" MARKETPRICE="62.2" ACCRUEDINT="0.0" />
       <row SECID="OLIQ" SECNAME="БПИФ Озон Денежный рынок" MARKETPRICE="106.5" ACCRUEDINT="0.0" />
       <row SECID="OMZZP" SECNAME="ап&quot;Объединён.  маш. заводы&quot;" MARKETPRICE="8500" ACCRUEDINT="0.0" />
@@ -483,12 +483,12 @@
       <row SECID="X5" SECNAME="Корпоративный центр ИКС 5" MARKETPRICE="2003" ACCRUEDINT="0.0" />
       <row SECID="XACCSK" SECNAME="ЗПИФ Акцент 5" MARKETPRICE="863" ACCRUEDINT="0.0" />
       <row SECID="XAVIUM" SECNAME="ЗПИФ Авиум" MARKETPRICE="1048" ACCRUEDINT="0.0" />
-      <row SECID="XCARRY" SECNAME="ИПИФ Уралсиб Кэрри 2" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
+      <row SECID="XCARRY" SECNAME="ИПИФ Уралсиб Кэрри 2" MARKETPRICE="1010.5" ACCRUEDINT="0.0" />
       <row SECID="XCREDI" SECNAME="ЗПИФ РЕКОРД Кредитный ресурс" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
       <row SECID="XEQTRU" SECNAME="ИПИФ Астра Рос акции 120/80" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
       <row SECID="XFMAGR" SECNAME="Финам Алгоритм роста" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
       <row SECID="XFMAGY" SECNAME="Финам Алгоритм роста в юанях" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
-      <row SECID="XFMAIN" SECNAME="Финам Абсолютный доход" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
+      <row SECID="XFMAIN" SECNAME="Финам Абсолютный доход" MARKETPRICE="2355000" ACCRUEDINT="0.0" />
       <row SECID="XFMOMB" SECNAME="Финам Омега Баланс" MARKETPRICE="0.0" ACCRUEDINT="0.0" />
       <row SECID="XHEDGE" SECNAME="ИПИФ ГПБ-Тактические решения" MARKETPRICE="276.95" ACCRUEDINT="0.0" />
       <row SECID="XHOUSE" SECNAME="ЗПИФ Инвестиции в недв" MARKETPRICE="1208" ACCRUEDINT="0.0" />
@@ -496,7 +496,7 @@
       <row SECID="XKLUCH" SECNAME="ИПИФ Ключевой актив" MARKETPRICE="11.158" ACCRUEDINT="0.0" />
       <row SECID="XLAMIX" SECNAME="ИПИФ АТОН - Индекс МосБиржи x2" MARKETPRICE="986" ACCRUEDINT="0.0" />
       <row SECID="XNIRUM" SECNAME="КЗПИФ НИРУМ капитал" MARKETPRICE="1071.2" ACCRUEDINT="0.0" />
-      <row SECID="XPROFI" SECNAME="ИПИФ Хедж-фонд Профицит" MARKETPRICE="1627.2" ACCRUEDINT="0.0" />
+      <row SECID="XPROFI" SECNAME="ИПИФ Хедж-фонд Профицит" MARKETPRICE="1627.4" ACCRUEDINT="0.0" />
       <row SECID="XQUANT" SECNAME="ИПИФ РЕКОРД КАПИТАЛ КВАНТ" MARKETPRICE="1290" ACCRUEDINT="0.0" />
       <row SECID="XSBORA" SECNAME="ЗПИФ Термы Бора-Бора" MARKETPRICE="7560" ACCRUEDINT="0.0" />
       <row SECID="XSECUR" SECNAME="Т-Капитал Обеспеченные Активы" MARKETPRICE="10.73" ACCRUEDINT="0.0" />
